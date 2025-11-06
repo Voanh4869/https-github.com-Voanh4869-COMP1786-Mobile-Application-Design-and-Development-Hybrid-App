@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Shortened URL";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm border-0 rounded-3">
+        <div class="card-body p-4 text-center">
+            <h2 class="mb-3 text-success">✅ Your Shortened URL</h2>
+            <hr />
+
+            @if (ViewBag.ShortUrl != null)
+            {
+                <p class="lead">Here’s your new short link:</p>
+                <a href="@ViewBag.ShortUrl" target="_blank" class="btn btn-outline-primary btn-lg">
+                    @ViewBag.ShortUrl
+                </a>
+            }
+            else
+            {
+                <p class="text-danger">No URL generated yet.</p>
+            }
+
+            <hr />
+            <a asp-action="Index" class="btn btn-secondary mt-3">Shorten Another URL</a>
+        </div>
+    </div>
+</div>

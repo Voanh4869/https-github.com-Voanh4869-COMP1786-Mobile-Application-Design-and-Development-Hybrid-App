@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week4AbstractionInheritance", "Week4AbstractionInheritance.csproj", "{0EF47855-E7C9-4A04-BA80-A5D288AE2C50}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EF47855-E7C9-4A04-BA80-A5D288AE2C50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EF47855-E7C9-4A04-BA80-A5D288AE2C50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EF47855-E7C9-4A04-BA80-A5D288AE2C50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EF47855-E7C9-4A04-BA80-A5D288AE2C50}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B1A9CB0D-C7C2-47ED-8CB0-C280EE8BCA05}
+	EndGlobalSection
+EndGlobal

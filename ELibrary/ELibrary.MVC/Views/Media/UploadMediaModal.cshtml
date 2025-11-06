@@ -1,0 +1,26 @@
+﻿@model ELibrary.MVC.ViewModels.MediaUploadVM
+
+<h1>Upload with Partial View</h1>
+
+<div class="row">
+    <div class="col-md-12">
+        <form id="formUploadPartialView" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+            <div class="mb-3">
+                <label asp-for="MediaFiles" class="form-label">Chọn file media:</label>
+                <input asp-for="MediaFiles" class="form-control" type="file" multiple accept="image/*,video/*,audio/*" />
+                <span asp-validation-for="MediaFiles" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label">Mô tả:</label>
+                <textarea asp-for="Description" rows="7" class="form-control"></textarea>
+            </div>
+
+            <div class="row" style="text-align: center;">
+                <button type="button" onclick="uploadMediaWithPartialView();" class="btn btn-primary">Upload</button>
+            </div>
+        </form>
+    </div>
+</div>
